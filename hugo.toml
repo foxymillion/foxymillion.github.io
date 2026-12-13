@@ -1,4 +1,8 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://foxymillion.github.io/'
 locale = 'en-us'
 title = 'My New Hugo Project'
 theme = 'ananke'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
